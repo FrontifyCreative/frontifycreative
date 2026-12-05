@@ -12,7 +12,7 @@ Frontify Creative adalah sebuah Creative Digital Studio yang berfokus pada penge
 
 Website ini dirancang sebagai platform profil studio digital sekaligus media untuk memperkenalkan layanan, menampilkan hasil karya, memperkenalkan tim kreatif, dan memudahkan calon klien mengajukan brief proyek secara langsung.
 
-🌐 **Live Website:** https://frontify-creative.vercel.app
+🌐 **Live Website:** Maintenance 
 
 ---
 
