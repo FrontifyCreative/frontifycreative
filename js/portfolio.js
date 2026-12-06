@@ -11,7 +11,7 @@ export const PROJECTS = [
     categoryLabel: "Edukasi Lingkungan",
     team: "Disuruh Ngikut",
     competition: "Techno Versary Vol. II",
-    achievement: "Top 20 Nasional",
+    achievement: "",
     score: "87.25",
     summary: "Platform manajemen sampah digital dan edukasi lingkungan berbasis sekolah.",
     detail: "Nusa Eco mengajak warga sekolah belajar memilah dan mengelola sampah lewat pengalaman web yang ringan dan mudah diikuti. Proyek ini dikerjakan bersama tim Disuruh Ngikut untuk kompetisi Techno Versary Vol. II.",
@@ -33,7 +33,6 @@ export const PROJECTS = [
     team: "Mejeuh Euy",
     competition: "Techno Versary Vol. II",
     achievement: "",
-    score: "85.70",
     summary: "Situs edukasi lingkungan tentang limbah industri dan cara mengelolanya dengan bijak.",
     detail: "Waste to Wonder mengajak pengunjung memahami apa yang terjadi di balik proses produksi dan bagaimana limbahnya dikelola. Proyek ini dikerjakan bersama tim Mejeuh Euy untuk kompetisi Techno Versary Vol. II.",
     members: ["Nurfadilah", "Andika Raditya", "Dika Hidayat"],
@@ -93,7 +92,7 @@ const shot = (p, sizes, eager = false) =>
 
 const badges = (p) => [
   p.achievement ? `<span class="badge badge-win">${e(p.achievement)}</span>` : "",
-  `<span class="badge badge-score">Skor ${e(p.score)}</span>`,
+  p.score ? `<span class="badge badge-score">Skor ${e(p.score)}</span>` : "",
 ].join("");
 
 function collabCard(p, i) {
