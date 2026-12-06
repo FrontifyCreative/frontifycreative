@@ -33,6 +33,7 @@ export const PROJECTS = [
     team: "Mejeuh Euy",
     competition: "Techno Versary Vol. II",
     achievement: "",
+    score: "85.70",
     summary: "Situs edukasi lingkungan tentang limbah industri dan cara mengelolanya dengan bijak.",
     detail: "Waste to Wonder mengajak pengunjung memahami apa yang terjadi di balik proses produksi dan bagaimana limbahnya dikelola. Proyek ini dikerjakan bersama tim Mejeuh Euy untuk kompetisi Techno Versary Vol. II.",
     members: ["Nurfadilah", "Andika Raditya", "Dika Hidayat"],
